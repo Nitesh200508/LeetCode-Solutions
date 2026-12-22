@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0455-assign-cookies) |
 | [0463-island-perimeter](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0463-island-perimeter) |
+| [0494-target-sum](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0494-target-sum) |
 | [0498-diagonal-traverse](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0498-diagonal-traverse) |
 | [0500-keyboard-row](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0500-keyboard-row) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0435-non-overlapping-intervals) |
+| [0494-target-sum](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0494-target-sum) |
 | [0746-min-cost-climbing-stairs](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/1025-divisor-game) |
@@ -497,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0040-combination-sum-ii) |
 | [0047-permutations-ii](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0047-permutations-ii) |
 | [0216-combination-sum-iii](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0216-combination-sum-iii) |
+| [0494-target-sum](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0494-target-sum) |
 | [0797-all-paths-from-source-to-target](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0797-all-paths-from-source-to-target) |
 ## String Matching
 |  |
@@ -660,4 +663,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Nitesh200508/LeetCode-Solutions/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
